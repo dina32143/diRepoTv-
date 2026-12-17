@@ -1,10 +1,62 @@
 #EXTM3U
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +2
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +3
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +4
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +5
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_IRK_1TV/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +6
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +7
+https://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_1TV/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +8
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Первый канал +9
+https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_1TV/variant.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +1
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +2
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +3
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +4
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +5
+https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +6
+https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +7
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +8
+https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия 1 +9
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",НТВ HD
+https://cdn.ntv.ru/ntv0/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",НТВ +1
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",НТВ +2
+https://cdn.ntv.ru/ntv2/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",НТВ +4
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",НТВ +7
+https://cdn.ntv.ru/ntv7/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Россия 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Россия К
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия К +2
+https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия К +4
+https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные и общие",Россия К +7
+https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",ТВ Центр
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Звезда
@@ -15,14 +67,8 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Солнце
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
-#EXTINF:-1 group-title="Федеральные и общие",Спас
-https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 group-title="Федеральные и общие",Первый канал
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Домашний
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-#EXTINF:-1 group-title="Федеральные и общие",НТВ HD
-https://cdn.ntv.ru/ntv0/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Пятница
 https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",ТНТ
@@ -53,54 +99,6 @@ https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные и общие",Пятница (резерв)
 https://streaming.televizor-24-tochka.ru/live/19.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +1
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +2
-https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +3
-https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +4
-https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +5
-https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +6
-https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +7
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +8
-https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия 1 +9
-https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия К +2
-https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия К +4
-https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",Россия К +7
-https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
-#EXTINF:-1 group-title="Часовые версии",НТВ +1
-https://cdn.ntv.ru/ntv1/playlist.m3u8
-#EXTINF:-1 group-title="Часовые версии",НТВ +2
-https://cdn.ntv.ru/ntv2/playlist.m3u8
-#EXTINF:-1 group-title="Часовые версии",НТВ +4
-https://cdn.ntv.ru/ntv4/playlist.m3u8
-#EXTINF:-1 group-title="Часовые версии",НТВ +7
-https://cdn.ntv.ru/ntv7/playlist.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +2
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +4
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +6
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +8
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +3
-https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +5
-https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_IRK_1TV/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +7
-https://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_1TV/variant.m3u8
-#EXTINF:-1 group-title="Часовые версии",Первый канал +9
-https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_1TV/variant.m3u8
 #EXTINF:-1 group-title="Татарские и региональные",ТМТВ
 https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_TMTV/variant.m3u8
 #EXTINF:-1 group-title="Татарские и региональные",ТНВ Татарстан
@@ -114,7 +112,7 @@ https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Татарские и региональные",Шаян ТВ
 https://shayan.bonus-tv.ru/cdn/shayan/playlist.m3u8
 #EXTINF:-1 group-title="Татарские и региональные",Туган Тел
-http://streamer.rtcommufa.ru:1935/tugantel/tugantel1/playlist.m3u8
+http://streamer.rtcommufa.ru:1935/tugantel/hd/playlist.m3u8
 #EXTINF:-1 group-title="Татарские и региональные",Хузур ТВ
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
 #EXTINF:-1 group-title="Татарские и региональные",Татарстан 24
@@ -129,6 +127,12 @@ http://bsttv.bonus-tv.ru:80/cdn/bst/playlist_sdhigh.m3u8
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 group-title="Башкирские",Тамыр
 https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 group-title="Удмуртия",Моя Удмуртия (Ижевск)
+https://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
+#EXTINF:-1 group-title="Удмуртия",Россия 24 (Ижевск)
+https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia24-sd/index.m3u8
+#EXTINF:-1 group-title="Удмуртия",Моя Удмуртия (резерв)
+http://hls-myudm.cdnvideo.ru/myudm-live/myudm.sdp/chunklist.m3u8
 #EXTINF:-1 group-title="Крым и Севастополь",Первый Крымский
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
 #EXTINF:-1 group-title="Крым и Севастополь",Крым 24
@@ -177,10 +181,6 @@ https://rutvkids.ru/live/efir/index.m3u8
 https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Большая Азия
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Волейбол
-https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Астрахань.Ru Sport
-https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 group-title="Смотрим",Смотрим 100% Любовь
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 #EXTINF:-1 group-title="Смотрим",Смотрим 100% Мужское
@@ -263,3 +263,55 @@ http://s7.merlive.am/Kinoman/index.m3u8
 http://switch.tv.kvant-telecom.ru/kino_i_zhizn/index.m3u8
 #EXTINF:-1 group-title="Кино — новые (проверить)",КиноМеню HD
 http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
+#EXTINF:-1 group-title="Новые — сериалы (проверить)",Суббота!
+http://hls2.hd-tv.club/2_super/index.m3u8
+#EXTINF:-1 group-title="Новые — сериалы (проверить)",СТС Love
+http://tv.streams.baikal-telecom.net:8080/CTC_LOVE/index.m3u8
+#EXTINF:-1 group-title="Новые — сериалы (проверить)",Сапфир HD
+http://77.235.1.19:8000/play/a070/index.m3u8
+#EXTINF:-1 group-title="Новые — сериалы (проверить)",Киносерия HD
+http://95.85.109.219:7000/play/a087
+#EXTINF:-1 group-title="Новые — сериалы (проверить)",Amedia Hit
+http://178.217.72.66:8080/Amedia_Hit/index.m3u8
+#EXTINF:-1 group-title="Новые — сериалы (проверить)",Amedia Premium HD
+http://178.217.72.66:8080/Amedia_Premium_HD/index.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",Киномикс HD
+http://77.235.1.19:8000/play/a05k/index.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",Еврокино HD
+http://89.221.57.5:8000/play/a00o/index.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",Иллюзион+
+http://158.160.149.81:8080/88/index.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",Кинопоказ HD
+http://178.217.72.66:8080/kinopokazhd/index.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",Киноужас HD
+http://95.85.109.219:7000/play/a00y
+#EXTINF:-1 group-title="Новые — кино (проверить)",Мужское кино HD
+http://77.235.1.19:8000/play/a08d/index.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",Кино 1 International
+http://213.172.73.132:8081/nimble_live/kino_1_int/playlist.m3u8
+#EXTINF:-1 group-title="Новые — кино (проверить)",КИНЕКО
+http://178.217.72.66:8080/kineko/index.m3u8
+#EXTINF:-1 group-title="Новые — развлечения (проверить)",Ю
+https://strm.yandex.ru/kal/utv/utv0.m3u8
+#EXTINF:-1 group-title="Новые — развлечения (проверить)",ТНТ4
+http://178.217.72.66:8080/TNT4/index.m3u8
+#EXTINF:-1 group-title="Новые — развлечения (проверить)",Мама
+http://stv.mediacdn.ru/live/cdn/mama/playlist.m3u8
+#EXTINF:-1 group-title="Новые — развлечения (проверить)",Доктор HD
+http://31.148.48.15/Doktor/index.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",Моя Планета
+http://tv.streams.baikal-telecom.net:8080/MoyaPlanetaHD/index.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",Наука
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",История
+http://178.217.72.66:8080/Istoriya/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",Живая Планета
+http://158.160.149.81:8080/1491/index.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",В мире животных HD
+http://86.57.209.210/AnimalFamily/index.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",viju Nature
+http://87.246.54.249:8085/ViasatNature/index.m3u8
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",viju History
+http://158.101.222.193:88/georgia_play.php?id=viasathist
+#EXTINF:-1 group-title="Новые — познавательные (проверить)",viju Explore
+http://158.101.222.193:88/georgia_play.php?id=viasatexp
